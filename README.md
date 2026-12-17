@@ -2,7 +2,12 @@
   <a href="https://sweepleaf.com"><img src="images/sweepleaf.png" alt="Sweepleaf, the free Mac cleaner that asks first, showing what fills a Mac" width="100%"></a>
 </p>
 
-<h1 align="center">Sweepleaf</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
+    <img src="images/logo-light.png" alt="Sweepleaf" height="64">
+  </picture>
+</p>
 
 <p align="center">
   <b>The free Mac cleaner that asks first.</b><br>
